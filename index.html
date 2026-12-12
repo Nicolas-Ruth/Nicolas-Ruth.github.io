@@ -6,8 +6,7 @@ layout: default
   <div class="ink slab" aria-hidden="true"></div>
   <h1>{{ site.title }}</h1>
   <ul>{% for t in site.topics %}<li>{{ t }}</li>{% endfor %}</ul>
-  <p>{{ site.author.position }} 
-    @ {{ site.author.department }}<br>{{ site.author.university }}</p>
+  <p>{{ site.author.position }}<br><strong class="dept">{{ site.author.department }}</strong><br>{{ site.author.university }}</p>
 </header>
 <section><h2>About</h2><div>
   <p>{{ site.bio }}</p>
