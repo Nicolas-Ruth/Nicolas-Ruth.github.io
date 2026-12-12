@@ -10,7 +10,6 @@ layout: default
 </header>
 <section><h2>About</h2><div>
   <p>{{ site.bio }}</p>
-  <p>Advised by {{ site.author.advisor }}. I work on {{ site.topics | join: ", " }}.</p>
 </div></section>
 <section><h2>Research</h2><div>
   {% assign papers = site.pages | where: "layout", "paper" | sort: "date" | reverse %}
