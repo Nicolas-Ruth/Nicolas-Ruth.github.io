@@ -37,3 +37,5 @@ h2{font-size:1.5rem;font-weight:500}
 h1.paper{max-width:none;font-size:clamp(1.6rem,4vw,2.4rem);font-stretch:100%;font-weight:500;line-height:1.2}
 .dept{font-weight:600;color:var(--ink);letter-spacing:.02em}
 .dept::before{content:"";display:inline-block;width:.6em;height:.6em;margin-right:.5em;background:var(--red);border-radius:50%}
+
+footer{max-width:58rem;margin:auto;padding:0 1.5rem 3rem;font-size:.9rem}

@@ -19,5 +19,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":{{ site.title | jsonify }},"url":{{ site.url | jsonify }},"jobTitle":{{ site.author.position | jsonify }},"affiliation":{"@type":"CollegeOrUniversity","name":{{ site.author.university | jsonify }}},"knowsAbout":{{ site.topics | jsonify }},"sameAs":[{% for p in site.profiles %}{{ p[1] | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}]}</script>
 {% endif %}
 </head>
-<body><main>{{ content }}</main></body>
+<body><main>{{ content }}</main>
+<footer><a href="{{ '/impressum/' | relative_url }}">Impressum</a> · <a href="{{ '/datenschutz/' | relative_url }}">Datenschutz</a></footer></body>
 </html>
