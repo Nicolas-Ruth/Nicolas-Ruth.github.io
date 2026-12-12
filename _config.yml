@@ -7,13 +7,13 @@ author:
   university: "Leipzig University"
   email: "nicolas.ruth@informatik.uni-leipzig.de"
   advisor: "Prof. Dr. Manuel Burghardt"
-topics: ["Computational Film Analysis", "Digital History", "Computer Vision"]
+topics: ["Computational Film Analysis"]
 bio: >-
-  Work in progress
+  Nicolas Ruth is a Ph.D. candidate and research associate at Leipzig University, supervised by Prof. Dr. Manuel Burghardt. As part of the Computational Humanities Group, he focuses his research on multimodal film analysis, specifically German ideological cinema from 1933 to 1945. He applies, develops and evaluates computer vision and audio analysis models to perform scalable analysis of audiovisual material, striving to bridge the gap between quantitative and qualitative analysis. He has also worked in a Computational Social Science project, integrating semi-automated methods in cognitive interviews for children's self- and proxy-assessments of health. He holds a bachelor's degree in digital humanities and a master's degree in data science. He has worked in the data science industry, where he was part of a machine learning specialist team. He trained computer scientists in machine learning (ML) methods and developed prototypes in the field of computer vision and predictive maintenance anomaly detection for the energy sector where he was also involved in project acquisition.
 profiles:
   Google Scholar: "https://scholar.google.com/citations?user=dE5EHLwAAAAJ"
   ORCID: "https://orcid.org/0000-0002-1126-6280"
-  GitHub: "https://github.com/Nicolas-le"
+  GitHub: "https://github.com/Nicolas-Ruth"
 teaching:
   - { course: "Computational Film Analysis Seminar (Master)", role: "Teacher", term: "WS 25/26 and WS 26/27", about: "Film theory and analysis, distant viewing, computer vision and audio analysis." }
   - { course: "Introduction to Stochastics (Bachelor)", role: "Instructor for the practical sessions", term: "SS 25", about: "Applied statistics and statistical coding in python." }
@@ -32,11 +32,14 @@ theses:
     level: "Bachelor's thesis"
     year: 2025
 presentations:
-  - { title: "Placeholder", event: "Placeholder", place: "City", year: 2026, type: "Talk" }
-skills: ["Python", "Bash", "R", "Natural language processing", "Computer vision", "Data visualization", "Applied statistics", "ML operationalization", "Data engineering", "IT security and encyption"]
+  - { title: "Silicon Interviews: Advancing Semi-Structured Interview Methodology Through AI-AI Simulations", authors: "Steinbrinker, Poppe, Ruth, Niekler", event: "ESRA25", year: 2025, type: "Workshop contribution" }
+  - { title: "Evaluating ASR for Social Science Research: A Comparison of Semantic Metrics", authors: "Kannewitz, Ruth, Niekler, Steinbrinker, Poppe", event: "ESRA25", year: 2025, type: "Workshop contribution" }
+  - { title: "Typified Role Behavior in LLM Agents: Evidence from a Two Agent Interview Simulation", authors: "Steinbrinker, Poppe, Niekler, Kannewitz, Ruth", event: "Venice Seminar 2025", year: 2025, type: "Workshop contribution" }
+  - { title: "Podium discussion with Prof. Dr. Ralph Ewerth", event: "Closing conference “Digitale Bilder und der Authoritarian Turn. Visualization, Manipulation, Control”, DFG Priority Programme “Das digitale Bild”", year: 2025, type: "Panel discussion" }
+  - { title: "A Scalable View on the Visual Narrative: Exploring Relationships in News Videos", event: "Digital Lab, Leipzig Research Centre Global Dynamics", year: 2024, type: "Talk" }
 training:
   - { name: "Mental Health First Responder", provider: "MHFA Ersthelfer Zentralinstitut für Seelische Gesundheit Mannheim", year: 2025}
-  - { name: "29th Summer School in Social Sciences Methods 7-22 August 2025. Integrating AI into the Qualitative Workflow. ( Funded by a travel scholarship by the DfG SPP 2431)", provider: "Università della Svizzera italiana", year: 2025}
+  - { name: "29th Summer School in Social Sciences Methods 7-22 August 2025. Integrating AI into the Qualitative Workflow. (Funded by a travel scholarship by the DfG SPP 2431)", provider: "Università della Svizzera italiana", year: 2025}
 
 plugins: [jekyll-sitemap]
 exclude: [README.md]

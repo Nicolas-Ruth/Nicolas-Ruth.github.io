@@ -28,9 +28,10 @@ layout: default
 </div></section>
 <section><h2>Presentations</h2><div>
   {% for p in site.presentations %}<article>
-    <h3>{{ p.title }}</h3>
-    <p>{{ p.type }}, {{ p.event }}, {{ p.place }}, {{ p.year }}.</p>
-  </article>{% endfor %}
+  <h3>{{ p.title }}</h3>
+  {% if p.authors %}<p>{{ p.authors }}</p>{% endif %}
+  <p>{{ p.type }}, {{ p.event }}{% if p.place %}, {{ p.place }}{% endif %}{% if p.year %}, {{ p.year }}{% endif %}.</p>
+</article>{% endfor %}
 </div></section>
 
 <section><h2>Further training</h2><div>
