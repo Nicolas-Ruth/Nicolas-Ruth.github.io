@@ -5,7 +5,8 @@ layout: default
 <article>
 <h1 class="paper">{{ page.title }}</h1>
 <p>{{ page.authors | join: ", " }}<br>{{ page.venue }}, {{ page.date | date: "%Y" }}</p>
-<h2>Abstract</h2><p>{{ page.summary }}</p>
+<h2>Abstract</h2><p{% if page.summary_lang %} lang="{{ page.summary_lang }}"{% endif %}>{{ page.summary }}</p>
+{% if page.summary_translation %}<h2>Abstract (translation)</h2><p lang="{{ page.summary_translation_lang | default: 'en' }}">{{ page.summary_translation }}</p>{% endif %}
 {{ content }}
 <p>Keywords: {{ page.keywords | join: ", " }}</p>
 {% if page.pdf %}<p><a href="{{ page.pdf }}">Read the paper (PDF)</a></p>{% endif %}
