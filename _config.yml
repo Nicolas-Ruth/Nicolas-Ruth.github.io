@@ -16,6 +16,7 @@ profiles:
   GitHub: "https://github.com/Nicolas-Ruth"
 teaching:
   - { course: "Computational Film Analysis Seminar (Master)", role: "Teacher", term: "WS 25/26 and WS 26/27", about: "Film theory and analysis, distant viewing, computer vision and audio analysis." }
+  - { course: "Current Trends in the Digital Humanities (Bachelor)", role: "Instructor for the practical sessions", term: "WS 26/27", about: "Data handling, web scraping and text analysis." }
   - { course: "Introduction to Stochastics (Bachelor)", role: "Instructor for the practical sessions", term: "SS 25", about: "Applied statistics and statistical coding in python." }
   - { course: "Research Seminar / How to Code Your Own DH Project: From Version Control to Machine Learning - Tips and Tricks (Bachelor)", role: "Teacher", term: "WS 24/25", about: "Introduction to python, data engineering, machine learning version control and code reviews." }
   - { course: "Research Seminar (Bachelor)", role: "Teaching assistant", term: "WS 22/23 and WS 23/24", about: "Supporting students to implement machine learning methods." }
