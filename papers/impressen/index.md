@@ -2,7 +2,7 @@
 layout: paper
 title: "\"Man will ja auch irgendwie impressen\": Erfahrungsbericht einer Mockkonferenz als Prüfungsformat für ein Digital Humanities Forschungsseminar."
 authors: ["Piontkowitz, V.", "Ruth, N."]
-date: 2026-01-01
+date: 2026-03-01
 venue: "DHd 2026 Nicht nur Text, nicht nur Daten (DHd2026) (DHd2026), Wien, Österreich."
 summary: "Wie können Prüfungsformate gestaltet werden, die Studierende motivieren und Wissenschaft als Praxis erfahrbar machen? Im Forschungsseminar Digital Humanities (B.Sc., Universität Leipzig) haben wir im Wintersemester 2024/25 eine Mockkonferenz als Prüfungsformat erprobt. Die Studierenden übernahmen dabei wechselnde Rollen: Sie verfassten ein Peer Review zu einem Fachartikel, bereiteten einen anderen Artikel als Konferenzvortrag auf, präsentierten diesen im Rahmen einer simulierten wissenschaftlichen Tagung und stellten sich den Fragen ihrer Kommiliton:innen. Das Setting zielte auf eine realitätsnahe Lernerfahrung, förderte zentrale wissenschaftliche Kompetenzen und wurde von den Studierenden sehr positiv bewertet. Sie berichteten von vertieftem Fachverständnis, erhöhter Motivation und einer als respektvoll und gemeinschaftlich empfundenen Prüfungsatmosphäre. Auch aus Sicht der Lehrenden zeigte sich ein klarer Mehrwert gegenüber klassischen Referatsformaten. Unser Poster stellt das Konzept, den Ablauf sowie studentisches Feedback vor und versteht sich als Impuls für den Dialog über partizipative, praxisnahe Prüfungsformate in den Digital Humanities und darüber hinaus."
 summary_lang: "de"
